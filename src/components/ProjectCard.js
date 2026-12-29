@@ -69,8 +69,11 @@ export const ProjectCard = ({
         <div className="proj-description">
           {title && <h4>{title}</h4>}
           <p>{description}</p>
-          {isInteractive && fromCV && (
-            <span className="proj-cv-tag">Pengalaman di CV</span>
+          {isInteractive && (
+            <div className="proj-card-meta">
+              {fromCV && <span className="proj-cv-tag">Pengalaman di CV</span>}
+              <span className="proj-mobile-cta">Lihat detail →</span>
+            </div>
           )}
         </div>
       </div>

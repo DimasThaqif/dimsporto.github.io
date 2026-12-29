@@ -60,12 +60,12 @@ export const Footer = () => {
           <Col sm={6}>
             <p className="mb-0 text-muted">© 2025 Dimas. All rights reserved.</p>
           </Col>
-          <Col sm={6} className="text-sm-end">
-            <div className="social-icon d-flex justify-content-sm-end gap-3">
-              <a href="https://www.linkedin.com/in/dimasthaqifattaulah/"><img src={navIcon1} alt="Icon" /></a>
-              <a href="https://www.facebook.com/dimas.attaulah"><img src={navIcon2} alt="Icon" /></a>
-              <a href="https://www.instagram.com/dimasthaqiff_/"><img src={navIcon3} alt="Icon" /></a>
-              <a href="https://github.com/DimasThaqif"><img src={navIcon4} alt="Icon" /></a>
+          <Col sm={6} className="text-sm-end mt-3 mt-sm-0">
+            <div className="social-icon footer-social-icon d-flex justify-content-start justify-content-sm-end gap-2">
+              <a href="https://www.linkedin.com/in/dimasthaqifattaulah/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src={navIcon1} alt="LinkedIn" /></a>
+              <a href="https://www.facebook.com/dimas.attaulah" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src={navIcon2} alt="Facebook" /></a>
+              <a href="https://www.instagram.com/dimasthaqiff_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src={navIcon3} alt="Instagram" /></a>
+              <a href="https://github.com/DimasThaqif" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img src={navIcon4} alt="GitHub" className="social-github-icon" /></a>
             </div>
           </Col>
         </Row>
