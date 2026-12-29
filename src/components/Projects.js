@@ -1,64 +1,23 @@
 import { Container, Row, Col, Tab } from "react-bootstrap";
 import { ProjectCard } from "./ProjectCard";
-import projImg1 from "../assets/img/bincobaru.png";
-import projImg2 from "../assets/img/absenbaru.png";
-import projImg3 from "../assets/img/konektra.jpg";
-import projImg4 from "../assets/img/bengkelbaru.png";
-import projImg5 from "../assets/img/diggitybaru.png";
-import projImg6 from "../assets/img/Manajemen.png";
-import projImg7 from "../assets/img/solar.png";
+import { ProjectDetailModal } from "./ProjectDetailModal";
+import { uiuxProjects } from "../data/projectsData";
 import colorSharp2 from "../assets/img/color-sharp2.png";
 import 'animate.css';
 import TrackVisibility from 'react-on-screen';
 import AOS from "aos";
 import "aos/dist/aos.css";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 
 export const Projects = () => {
+  const [selectedProject, setSelectedProject] = useState(null);
+
   useEffect(() => {
     AOS.init({
       duration: 800,
       once: false, // agar tetap animasi saat scroll
     });
   }, []);
-
-  const projects = [
-    {
-      title: "Company Profile",
-      description: "PT Binco Ran Nusantara",
-      imgUrl: projImg1,
-      link: "https://docs.google.com/presentation/d/1OqlI_LPHiwV8RPvexBYxz6FBWv9dtHjJ2YqWPEHDmPM/edit?usp=sharing"
-    },
-    {
-      title: "Employee Attendence App",
-      description: "Self Project",
-      imgUrl: projImg2,
-      link: "https://docs.google.com/presentation/d/1vaPH2t6QdaPOLfs_f_g-rvAojXYGiSTz2J9CAHNyAe8/edit?usp=sharing"
-    },
-    {
-      title: "Deaf and Speech Impaired App",
-      description: "Bangkit Academy",
-      imgUrl: projImg3,
-      link: "https://www.figma.com/proto/mhEqkLbxb0YR1KsQbDXhQd/KonekTra-Prototype?page-id=0%3A1&node-id=10-629&p=f&viewport=55%2C472%2C0.23&t=9nPuxdOgWnrwUgv0-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2%3A613"
-    },
-    {
-      title: "Workshop Ticket Retrieval App",
-      description: "Bengkel Bowo",
-      imgUrl: projImg4,
-      link: "https://docs.google.com/presentation/d/1HTgpOMMlc5Udu1qfUQwkA6KzCFIp9zr5W65Zr3WB3aE/edit?usp=sharing"
-    },
-    {
-      title: "Company Profile dan E-learning",
-      description: "Diggity",
-      imgUrl: projImg5,
-      link: "https://docs.google.com/presentation/d/1ZJfwuTPfcEZGqHL1QIq8B3gLmpdgUUj6_Evz4PRKzdw/edit?usp=sharing"
-    },
-    {
-      title: "Management App",
-      description: "DianMandiri Group",
-      imgUrl: projImg6,
-    },
-  ];
 
   return (
     <section className="project" id="projects">
@@ -69,26 +28,21 @@ export const Projects = () => {
               {({ isVisible }) =>
                 <div className={isVisible ? "animate__animated animate__fadeIn" : ""}>
                   <h2>Projects UI/UX Design</h2>
-                  <p></p>
-                  <Tab.Container id="projects-tabs" defaultActiveKey="first">
-                    <Tab.Content id="slideInUp" className={isVisible ? "animate__animated animate__slideInUp" : ""}>
+                  <p>Klik salah satu proyek untuk melihat detail desain, peran, dan cakupan fitur.</p>
+                  <Tab.Container id="projects-uiux-tabs" defaultActiveKey="first">
+                    <Tab.Content id="slideInUp-uiux" className={isVisible ? "animate__animated animate__slideInUp" : ""}>
                       <Tab.Pane eventKey="first">
                         <Row>
-                          {projects.map((project, index) => (
+                          {uiuxProjects.map((project, index) => (
                             <ProjectCard
-                              key={index}
+                              key={project.id}
                               {...project}
+                              onSelect={() => setSelectedProject(project)}
                               aosAnimation="fade-up"
                               aosDelay={index * 100}
                             />
                           ))}
                         </Row>
-                      </Tab.Pane>
-                      <Tab.Pane eventKey="section">
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque quam, quod neque provident velit, rem explicabo excepturi id illo molestiae blanditiis, eligendi dicta officiis asperiores delectus quasi inventore debitis quo.</p>
-                      </Tab.Pane>
-                      <Tab.Pane eventKey="third">
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque quam, quod neque provident velit, rem explicabo excepturi id illo molestiae blanditiis, eligendi dicta officiis asperiores delectus quasi inventore debitis quo.</p>
                       </Tab.Pane>
                     </Tab.Content>
                   </Tab.Container>
@@ -99,6 +53,12 @@ export const Projects = () => {
         </Row>
       </Container>
       <img className="background-image-right" src={colorSharp2} alt="bg" />
+      <ProjectDetailModal
+        project={selectedProject}
+        show={Boolean(selectedProject)}
+        onHide={() => setSelectedProject(null)}
+      />
     </section>
   );
 };
+
