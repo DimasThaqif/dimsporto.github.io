@@ -35,9 +35,10 @@ export const Skills = () => {
         { threshold: 0.5 }
       );
 
-      if (ref.current) observer.observe(ref.current);
+      const currentNode = ref.current;
+      if (currentNode) observer.observe(currentNode);
       return () => {
-        if (ref.current) observer.unobserve(ref.current);
+        if (currentNode) observer.unobserve(currentNode);
       };
     }, []);
 
