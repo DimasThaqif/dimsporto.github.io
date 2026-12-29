@@ -59,12 +59,12 @@ export const Banner = () => {
                 
                 {/* Tombol Download CV */}
                 <a
-  href="/CVDimasThaqif.pdf"
-  download
-  className="btn btn-custom-download animate__animated animate__fadeInUp"
->
-  Download CV Saya <ArrowRightCircle size={25} />
-</a>
+                  href="/CV_Dimas.pdf"
+                  download="CV_Dimas_Thaqif.pdf"
+                  className="btn btn-custom-download animate__animated animate__fadeInUp"
+                >
+                  Download CV Saya <ArrowRightCircle size={25} />
+                </a>
               </div>}
             </TrackVisibility>
           </Col>
