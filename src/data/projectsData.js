@@ -7,6 +7,7 @@ import manajemenImg from "../assets/img/Manajemen.png";
 import solarImg from "../assets/img/solar.png";
 import karimunImg from "../assets/img/karimun.png";
 import bookImg from "../assets/img/Book.png";
+import cyclemotoImg from "../assets/img/cyclemoto.png";
 
 export const uiuxProjects = [
   {
@@ -18,17 +19,17 @@ export const uiuxProjects = [
     linkLabel: "Lihat Presentasi UI/UX",
     category: "UI/UX Design",
     role: "UI/UX Designer (Freelance)",
-    period: "Freelance Project",
+    period: "Freelance Project (3 Bulan)",
     client: "PT Binco Ran Nusantara",
     fromCV: false,
     summary:
-      "Perancangan antarmuka website Company Profile untuk PT Binco Ran Nusantara yang memperkenalkan profil perusahaan serta lini mesin pengolahan produk turunan serabut kelapa bernilai jual tinggi.",
+      "Perancangan antarmuka website Company Profile dan konsep dashboard internal untuk PT Binco Ran Nusantara yang memperkenalkan profil perusahaan serta lini mesin pengolahan produk turunan serabut kelapa bernilai jual tinggi.",
     highlights: [
-      "Merancang struktur informasi dan navigasi utama website meliputi Home, About, Product, Gallery, Contact, dan Login.",
-      "Menyusun tampilan katalog produk unggulan dengan hierarki visual yang jelas agar informasi produk mudah dipahami calon mitra bisnis.",
+      "Merancang struktur informasi dan navigasi utama website meliputi Home, About, Product (termasuk halaman detail produk Cocorope & Flower Pot), Gallery, Contact, dan Login.",
+      "Menyusun tampilan katalog produk unggulan serta konsep dashboard internal dalam bentuk prototipe interaktif.",
       "Menyelaraskan identitas visual dan warna brand perusahaan ke dalam layout web yang bersih dan responsif.",
     ],
-    tools: ["Figma", "UI Design", "UX Research", "Wireframing", "Web Design"],
+    tools: ["Figma", "UI Design", "UX Research", "Wireframing", "Interactive Prototype"],
   },
   {
     id: "uiux-attendance",
@@ -68,7 +69,7 @@ export const uiuxProjects = [
       "Desain UI/UX dan prototipe interaktif KonekTra (Capstone Team CH2-PS179) — aplikasi mobile inklusif yang dirancang untuk membantu komunikasi tanpa hambatan bagi penyandang tunarungu dan tunawicara.",
     highlights: [
       "Merancang antarmuka aplikasi komunikasi inklusif di Figma yang mengutamakan keterbacaan, kesederhanaan alur, dan aksesibilitas pengguna.",
-      "Mendesain alur fitur komunikasi teks, input suara, serta pengelolaan riwayat percakapan (simpan dan hapus) dalam bentuk prototipe interaktif.",
+      "Mendesain alur 3 fitur utama komunikasi: Text to Speech, Text to Sign, dan Sign to Text, beserta pengelolaan riwayat percakapan.",
       "Menyiapkan komponen antarmuka di Figma agar dapat langsung ditransformasikan ke aplikasi Android menggunakan bahasa Kotlin.",
       "Berkolaborasi bersama tim lintas disiplin di Bangkit Academy dari tahap eksplorasi solusi hingga validasi desain.",
     ],
@@ -83,38 +84,38 @@ export const uiuxProjects = [
     linkLabel: "Lihat Presentasi UI/UX",
     category: "UI/UX Design",
     role: "UI/UX Designer (Freelance)",
-    period: "Freelance Project",
+    period: "Freelance Project (1 Bulan)",
     client: "Bengkel Bowo",
     fromCV: false,
     summary:
-      "Perancangan UI/UX aplikasi mobile pengambilan nomor antrian bengkel secara digital untuk Bengkel Bowo agar pelanggan dapat memantau antrian dan melihat layanan servis dengan lebih praktis.",
+      "Perancangan UI/UX aplikasi mobile pengambilan nomor antrian dan pemesanan servis bengkel secara online untuk Bengkel Bowo, mencakup tampilan pelanggan (User) dan pengelola (Admin).",
     highlights: [
-      "Merancang fitur pengambilan antrian digital ('Ambil Antrianmu') disertai informasi nomor antrian berjalan secara real-time.",
-      "Menyusun katalog layanan bengkel seperti Service AC, Cat Full Body, Tune Up, dan Service Kampas dengan ikonografi yang jelas serta indikator promo.",
-      "Mendesain alur autentikasi pengguna hingga kartu tiket antrian yang ringkas dan mudah dipahami.",
+      "Melakukan riset pengguna, penyusunan user flow, dan wireframing untuk alur pemesanan antrian online, estimasi waktu tunggu, dan notifikasi status servis.",
+      "Merancang halaman User (Login, Homepage, Ambil Antrian, Katalog Jasa Servis, History, dan Profile).",
+      "Merancang halaman Admin (Register, Login, Homepage, Invoice Masuk, Detail Invoice, History, dan Profile).",
     ],
-    tools: ["Figma", "Mobile UI/UX", "Wireframing", "Prototyping"],
+    tools: ["Figma", "Mobile UI/UX", "User Research", "Wireframing", "Prototyping"],
   },
   {
     id: "uiux-diggity",
     title: "Company Profile dan E-learning",
-    description: "Diggity",
+    description: "Diggity — CV. Sinergi Cita Digital",
     imgUrl: diggityImg,
     link: "https://docs.google.com/presentation/d/1ZJfwuTPfcEZGqHL1QIq8B3gLmpdgUUj6_Evz4PRKzdw/edit?usp=sharing",
     linkLabel: "Lihat Presentasi UI/UX",
-    category: "UI/UX Design",
-    role: "UI/UX Designer (Freelance)",
-    period: "Freelance Project",
-    client: "Diggity",
+    category: "UI/UX & Frontend",
+    role: "UI/UX Designer & Frontend Developer",
+    period: "CV. Sinergi Cita Digital (±1 Tahun)",
+    client: "Diggity (CV. Sinergi Cita Digital)",
     fromCV: false,
     summary:
-      "Perancangan UI/UX website Company Profile dan platform E-learning untuk Diggity yang menghadirkan solusi digitalisasi bisnis berbasis cloud, layanan pengembangan digital, serta modul pembelajaran.",
+      "Perancangan ulang UI/UX dan pengembangan frontend untuk website Company Profile serta platform E-learning Diggity milik CV. Sinergi Cita Digital yang menghadirkan solusi digitalisasi bisnis berbasis cloud.",
     highlights: [
-      "Merancang struktur halaman website korporat dan edukasi meliputi Layanan, Produk, Akademi (E-learning), Panduan, Tentang, dan pilihan bahasa.",
-      "Menyusun halaman detail produk solusi bisnis berbasis cloud dengan penekanan pada otomasi operasional dan keamanan data.",
+      "Melakukan user research, redesain user flow, dan perancangan antarmuka modern untuk halaman Layanan, Produk, Akademi (E-learning), Panduan, dan Tentang.",
+      "Mengembangkan komponen frontend modular dan reusable menggunakan TypeScript untuk menjaga konsistensi serta skalabilitas antarmuka.",
       "Mendesain alur Sign In / Sign Up serta sistem komponen antarmuka yang konsisten untuk tampilan desktop dan responsif.",
     ],
-    tools: ["Figma", "Web UI/UX", "Design System", "Prototyping"],
+    tools: ["Figma", "TypeScript", "Web UI/UX", "Design System", "Prototyping"],
   },
   {
     id: "uiux-management",
@@ -154,14 +155,14 @@ export const programmingProjects = [
     fromCV: true,
     cvExperience: "Android Developer (Kotlin) — Bangkit Academy",
     summary:
-      "Pengembangan aplikasi Android KonekTra (Capstone Bangkit Academy CH2-PS179) menggunakan Kotlin untuk membantu komunikasi teman tuli dan teman bisu melalui pengolahan data secara real-time.",
+      "Pengembangan aplikasi Android KonekTra (Capstone Bangkit Academy CH2-PS179) menggunakan Kotlin untuk membantu komunikasi teman tuli dan teman bisu melalui 3 fitur utama: Text to Speech, Text to Sign, dan Sign to Text.",
     highlights: [
-      "Mengubah desain antarmuka dari Figma menjadi komponen aplikasi Android menggunakan bahasa pemrograman Kotlin.",
-      "Menerapkan prinsip Clean Architecture dalam pengembangan aplikasi Android untuk menjaga struktur kode tetap terorganisir, mudah dipahami, serta lebih fleksibel dalam pengembangan lanjutan.",
-      "Menghubungkan aplikasi Android dengan REST API untuk menampilkan dan mengelola data secara real-time.",
+      "Mengubah desain antarmuka dari Figma menjadi komponen aplikasi Android menggunakan bahasa pemrograman Kotlin dan Jetpack Components.",
+      "Menerapkan prinsip Clean Architecture dan pola MVVM dalam pengembangan aplikasi Android agar struktur kode terorganisir, mudah dipahami, dan fleksibel.",
+      "Menghubungkan aplikasi Android dengan REST API Cloud Computing dan Firebase untuk menampilkan serta mengelola data secara real-time.",
       "Bekerja secara kolaboratif dengan anggota tim menggunakan GitHub sebagai alat manajemen versi kode.",
     ],
-    tools: ["Kotlin", "Android", "Clean Architecture", "REST API", "Figma", "GitHub"],
+    tools: ["Kotlin", "Android", "MVVM", "Clean Architecture", "Firebase", "REST API", "GitHub"],
   },
   {
     id: "prog-solarrepo",
@@ -177,15 +178,38 @@ export const programmingProjects = [
     fromCV: true,
     cvExperience: "Frontend Developer (React.js) — PT. Bina Lintas Usaha Ekonomi",
     summary:
-      "Pengembangan antarmuka aplikasi web Solar Repo menggunakan React.js di PT. Bina Lintas Usaha Ekonomi untuk menampilkan pemetaan lokasi interaktif, dashboard data, serta pengelolaan data secara real-time.",
+      "Pengembangan aplikasi web Solar Repo menggunakan React.js di PT. Bina Lintas Usaha Ekonomi untuk memantau sebaran penggunaan panel surya di Indonesia melalui peta interaktif, dashboard data, dan pengelolaan data real-time.",
     highlights: [
-      "Menghubungkan antarmuka aplikasi dengan layanan backend melalui integrasi API, sehingga data dapat ditampilkan secara real-time dan interaktif.",
-      "Membangun dashboard untuk menampilkan data serta peta interaktif dengan fitur pencarian lokasi.",
+      "Menghubungkan antarmuka aplikasi dengan layanan backend melalui integrasi API, sehingga data dan pin lokasi dapat ditampilkan secara real-time dan interaktif.",
+      "Membangun dashboard untuk menampilkan data serta peta interaktif dengan fitur pencarian lokasi dan optimasi state/render.",
       "Membangun fitur CRUD (Create, Read, Update, Delete) untuk pengelolaan data sistem.",
       "Menerapkan prinsip Clean Architecture untuk menjaga struktur aplikasi tetap rapi, mudah dipahami, serta fleksibel terhadap perubahan.",
       "Aktif berkolaborasi dalam tim pengembang menggunakan GitHub sebagai alat manajemen versi kode.",
     ],
     tools: ["React.js", "REST API", "Clean Architecture", "CRUD", "Leaflet Map", "GitHub"],
+  },
+  {
+    id: "prog-cyclemoto",
+    title: "CycleMoto",
+    description: "BNSP Project — Junior Web Developer",
+    imgUrl: cyclemotoImg,
+    link: null,
+    linkLabel: null,
+    category: "Web Development",
+    role: "Junior Web Developer (PHP Native & HTML)",
+    period: "Juni 2024 – Juli 2024",
+    client: "Vocational School Graduate Academy DTS / Sertifikasi BNSP",
+    fromCV: true,
+    cvExperience: "Junior Web Developer (HTML) — VSGA Digital Talent Scholarship (BNSP)",
+    summary:
+      "Pengembangan website profil usaha dan layanan bengkel sepeda motor CycleMoto untuk Uji Kompetensi Sertifikasi BNSP Junior Web Developer menggunakan PHP Native, HTML, CSS (Bootstrap), dan MySQL tanpa framework eksternal.",
+    highlights: [
+      "Membangun halaman web fungsional meliputi Beranda, About Us, Produk Kami, Kontak Kami, Galeri, dan halaman Daftar menggunakan PHP Native, HTML, CSS, dan Bootstrap.",
+      "Melakukan slicing desain antarmuka menjadi halaman web yang responsif dengan navigasi intuitif dan struktur halaman yang rapi.",
+      "Mengimplementasikan validasi form sederhana, alur server-side PHP, serta integrasi database MySQL untuk pengelolaan data.",
+      "Menerapkan prinsip Clean Architecture sebagai pendekatan membangun kode yang terstruktur, terorganisir, dan mudah dipelihara.",
+    ],
+    tools: ["PHP Native", "HTML5", "CSS3", "Bootstrap", "MySQL", "Clean Architecture"],
   },
   {
     id: "prog-karimun",
