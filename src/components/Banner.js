@@ -88,6 +88,10 @@ export const Banner = () => {
                 aplikasi Android Kotlin yang terintegrasi dengan REST API.
               </p>
 
+              <div className="hero-visual hero-visual-mobile d-md-none">
+                <img src={headerImg} alt="Ilustrasi portofolio Dimas Thaqif" />
+              </div>
+
               <div className="hero-cta-group">
                 <a
                   href="/CV_Dimas.pdf"
@@ -118,7 +122,7 @@ export const Banner = () => {
             </div>
           </Col>
 
-          <Col xs={12} md={5} xl={5}>
+          <Col xs={12} md={5} xl={5} className="d-none d-md-block">
             <div className="hero-visual">
               <img src={headerImg} alt="Ilustrasi portofolio Dimas Thaqif" />
             </div>

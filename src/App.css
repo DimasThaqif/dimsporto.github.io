@@ -1451,13 +1451,24 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   .hero-description {
     font-size: 15px;
     line-height: 1.65;
-    margin-bottom: 24px;
+    margin-bottom: 18px;
+  }
+  .hero-visual-mobile {
+    display: flex;
+    justify-content: center;
+    margin: 6px 0 22px;
+  }
+  .hero-visual-mobile img {
+    max-width: 205px;
+    width: 100%;
+    height: auto;
+    display: block;
   }
   .hero-cta-group {
     flex-direction: column;
     align-items: stretch;
     gap: 10px;
-    margin-bottom: 22px;
+    margin-bottom: 20px;
   }
   .hero-btn-primary,
   .hero-btn-secondary {
@@ -1467,11 +1478,6 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   }
   .hero-stack {
     font-size: 12.5px;
-  }
-  .hero-visual img {
-    max-width: 230px;
-    margin: 22px auto 0;
-    display: block;
   }
 
   /* About */
