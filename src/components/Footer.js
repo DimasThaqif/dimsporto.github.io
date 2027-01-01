@@ -15,7 +15,7 @@ export const Footer = () => {
               <span className="h5 mb-0">PortoDims</span>
             </div>
             <p className="mb-1">Email: dimasthaqif10@gmail.com</p>
-            <p>Tamanan, Kecamatan Banguntapan, Kabupaten Bantul, Daerah Istimewa Yogyakarta, Indonesia</p>
+            <p>Jl. Palmerah Utara No.82 1, RT.1/RW.6, Palmerah, Kec. Palmerah, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11480</p>
           </Col>
 
           <Col md={2} className="mb-3">
@@ -39,17 +39,16 @@ export const Footer = () => {
           <Col md={4} className="mb-3">
             <h6 className="text-uppercase fw-bold mb-3">Lokasi</h6>
             <div className="ratio ratio-4x3">
-            <iframe
-  title="Google Map Kost D3"
-  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.7551638871415!2d110.3845391!3d-7.8349115!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a570b1f03ff0f%3A0xd3f4a4cccc1cdacf!2sKost%20D3!5e0!3m2!1sen!2sid!4v1713184333052!5m2!1sen!2sid"
-  width="100%"
-  height="100%"
-  style={{ border: 0 }}
-  allowFullScreen=""
-  loading="lazy"
-  referrerPolicy="no-referrer-when-downgrade"
-/>
-
+              <iframe
+                title="Google Map Palmerah Jakarta Barat"
+                src="https://maps.google.com/maps?q=Jl.%20Palmerah%20Utara%20No.82%2C%20RT.1%2FRW.6%2C%20Palmerah%2C%20Kec.%20Palmerah%2C%20Kota%20Jakarta%20Barat%2C%20DKI%20Jakarta%2011480&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                allowFullScreen=""
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
             </div>
           </Col>
         </Row>
