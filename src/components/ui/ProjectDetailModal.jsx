@@ -1,7 +1,30 @@
+import { useState, useEffect } from "react";
 import { Modal } from "react-bootstrap";
 
 export const ProjectDetailModal = ({ project, show, onHide }) => {
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  useEffect(() => {
+    setActiveIndex(0);
+  }, [project?.id, show]);
+
   if (!project) return null;
+
+  const slides =
+    project.gallery && project.gallery.length > 0
+      ? project.gallery
+      : [{ src: project.imgUrl, caption: project.title }];
+
+  const currentSlide = slides[activeIndex] || slides[0];
+  const hasMultiple = slides.length > 1;
+
+  const handlePrev = () => {
+    setActiveIndex((prev) => (prev === 0 ? slides.length - 1 : prev - 1));
+  };
+
+  const handleNext = () => {
+    setActiveIndex((prev) => (prev === slides.length - 1 ? 0 : prev + 1));
+  };
 
   return (
     <Modal
@@ -55,8 +78,60 @@ export const ProjectDetailModal = ({ project, show, onHide }) => {
       </div>
 
       <Modal.Body className="project-modal-body">
-        <div className="project-modal-preview">
-          <img src={project.imgUrl} alt={project.title} />
+        <div className="project-gallery">
+          <div className="project-modal-preview">
+            <img
+              src={currentSlide.src}
+              alt={currentSlide.caption || project.title}
+            />
+            {hasMultiple && (
+              <>
+                <button
+                  type="button"
+                  className="gallery-nav-btn gallery-nav-prev"
+                  onClick={handlePrev}
+                  aria-label="Gambar sebelumnya"
+                >
+                  ‹
+                </button>
+                <button
+                  type="button"
+                  className="gallery-nav-btn gallery-nav-next"
+                  onClick={handleNext}
+                  aria-label="Gambar berikutnya"
+                >
+                  ›
+                </button>
+                <span className="gallery-counter">
+                  {activeIndex + 1} / {slides.length}
+                </span>
+              </>
+            )}
+          </div>
+
+          {currentSlide.caption && hasMultiple && (
+            <p className="gallery-caption">{currentSlide.caption}</p>
+          )}
+
+          {hasMultiple && (
+            <div className="gallery-thumbs" role="tablist" aria-label="Galeri tangkapan layar proyek">
+              {slides.map((slide, idx) => (
+                <button
+                  key={idx}
+                  type="button"
+                  role="tab"
+                  aria-selected={idx === activeIndex}
+                  aria-label={`Tampilkan gambar ${idx + 1}: ${slide.caption || project.title}`}
+                  className={`gallery-thumb-btn${
+                    idx === activeIndex ? " active" : ""
+                  }`}
+                  onClick={() => setActiveIndex(idx)}
+                >
+                  <img src={slide.src} alt="" />
+                </button>
+              ))}
+            </div>
+          )}
         </div>
 
         <div className="project-modal-heading">
