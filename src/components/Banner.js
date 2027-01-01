@@ -1,83 +1,130 @@
 import { useState, useEffect } from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import headerImg from "../assets/img/header-img.svg";
-import { ArrowRightCircle } from 'react-bootstrap-icons';
-import 'animate.css';
-import TrackVisibility from 'react-on-screen';
+import { Download, ArrowRight } from "react-bootstrap-icons";
 
-const TO_ROTATE = ["Web Developer", "Web Designer", "UI/UX Designer"];
+const TO_ROTATE = [
+  "Fullstack Developer",
+  "Frontend Engineer",
+  "Android Developer",
+  "UI/UX Designer",
+];
+
+const CORE_STACK = [
+  "Next.js",
+  "TypeScript",
+  "Java",
+  "Laravel",
+  "Vue",
+  "React",
+  "Kotlin",
+  "Figma",
+];
 
 export const Banner = () => {
   const [loopNum, setLoopNum] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
-  const [text, setText] = useState('');
-  const [delta, setDelta] = useState(300 - Math.random() * 100);
+  const [text, setText] = useState("Fullstack Developer");
+  const [delta, setDelta] = useState(1400);
   const period = 2000;
 
   useEffect(() => {
     const tick = () => {
-      let i = loopNum % TO_ROTATE.length;
-      let fullText = TO_ROTATE[i];
-      let updatedText = isDeleting
+      const i = loopNum % TO_ROTATE.length;
+      const fullText = TO_ROTATE[i];
+      const updatedText = isDeleting
         ? fullText.substring(0, text.length - 1)
         : fullText.substring(0, text.length + 1);
 
       setText(updatedText);
 
       if (isDeleting) {
-        setDelta(prevDelta => prevDelta / 2);
+        setDelta(55);
+      } else {
+        setDelta(95);
       }
 
       if (!isDeleting && updatedText === fullText) {
         setIsDeleting(true);
         setDelta(period);
-      } else if (isDeleting && updatedText === '') {
+      } else if (isDeleting && updatedText === "") {
         setIsDeleting(false);
-        setLoopNum(prevLoop => prevLoop + 1);
-        setDelta(500);
+        setLoopNum((prevLoop) => prevLoop + 1);
+        setDelta(280);
       }
     };
 
-    let ticker = setInterval(() => {
+    const ticker = setInterval(() => {
       tick();
     }, delta);
 
-    return () => { clearInterval(ticker); };
+    return () => {
+      clearInterval(ticker);
+    };
   }, [text, delta, isDeleting, loopNum]);
 
   return (
     <section className="banner" id="home">
       <Container>
-        <Row className="aligh-items-center">
-          <Col xs={12} md={6} xl={7}>
-            <TrackVisibility>
-              {({ isVisible }) =>
-              <div className={isVisible ? "animate__animated animate__fadeIn" : ""}>
-                <span className="tagline">Welcome to my Portfolio</span>
-                <h1>{`Hi! I'm Dimas`} <span className="txt-rotate" dataPeriod="1000" data-rotate='[ "Web Developer", "Web Designer", "UI/UX Designer" ]'><span className="wrap">{text}</span></span></h1>
-                <p>Saya sangat antusias dalam mengembangkan keterampilan di bidang Web Development dan UI/UX Design. Saya senang mengeksplorasi ide-ide baru melalui proyek pribadi untuk memperdalam pemahaman saya di bidang ini.</p>
-                
-                {/* Tombol Download CV */}
+        <Row className="align-items-center g-4">
+          <Col xs={12} md={7} xl={7}>
+            <div className="hero-content">
+              <p className="hero-eyebrow">
+                Jakarta, Indonesia &nbsp;·&nbsp; Fullstack Developer &amp; UI/UX
+                Designer
+              </p>
+
+              <h1 className="hero-title">
+                <span className="hero-name">Dimas Thaqif Attaulah</span>
+                <span className="hero-role" aria-live="polite">
+                  <span className="wrap">{text}</span>
+                </span>
+              </h1>
+
+              <p className="hero-description">
+                Fullstack Developer &amp; UI/UX Designer yang berpengalaman
+                membangun dashboard web berskala besar dengan{" "}
+                <strong>Next.js, Java, Laravel, Vue, dan React</strong>, serta
+                aplikasi Android Kotlin yang terintegrasi dengan REST API.
+              </p>
+
+              <div className="hero-cta-group">
                 <a
                   href="/CV_Dimas.pdf"
                   download="CV_Dimas_Thaqif.pdf"
-                  className="btn btn-custom-download animate__animated animate__fadeInUp"
+                  className="hero-btn-primary"
                 >
-                  Download CV Saya <ArrowRightCircle size={25} />
+                  <Download size={17} aria-hidden="true" />
+                  <span>Download CV</span>
                 </a>
-              </div>}
-            </TrackVisibility>
+                <a href="#projects" className="hero-btn-secondary">
+                  <span>Lihat Proyek</span>
+                  <ArrowRight size={18} aria-hidden="true" />
+                </a>
+              </div>
+
+              <div className="hero-stack" aria-label="Teknologi utama">
+                {CORE_STACK.map((tech, idx) => (
+                  <span key={tech} className="hero-stack-item">
+                    {tech}
+                    {idx < CORE_STACK.length - 1 && (
+                      <span className="hero-stack-sep" aria-hidden="true">
+                        ·
+                      </span>
+                    )}
+                  </span>
+                ))}
+              </div>
+            </div>
           </Col>
-          <Col xs={12} md={6} xl={5}>
-            <TrackVisibility>
-              {({ isVisible }) =>
-                <div className={isVisible ? "animate__animated animate__zoomIn" : ""}>
-                  <img src={headerImg} alt="Header Img"/>
-                </div>}
-            </TrackVisibility>
+
+          <Col xs={12} md={5} xl={5}>
+            <div className="hero-visual">
+              <img src={headerImg} alt="Ilustrasi portofolio Dimas Thaqif" />
+            </div>
           </Col>
         </Row>
       </Container>
     </section>
-  )
-}
+  );
+};
