@@ -1,36 +1,51 @@
-# Personal Portfolio Website in React
+# PortoDims — Personal Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Personal portfolio website for **Dimas Thaqif Attaulah** (Fullstack Developer & UI/UX Designer), built with React and deployed on Vercel.
 
-<img width="1266" alt="Screen Shot 2022-06-19 at 2 18 18 PM" src="https://user-images.githubusercontent.com/50160672/174933373-1ba6cadf-1c9a-48c3-aa58-984d0bd62d82.png">
+Live site: [https://portodims.vercel.app](https://portodims.vercel.app)
 
-Built using:
+## Features
 
-- Front-end library: React
-- CSS framework: React-bootstrap
-- CSS animations library: Animate.css
+- **Hero Section**: Value proposition, dynamic role typing effect, direct CV download, and core tech stack overview.
+- **About & Education**: Personal profile, bio, and education timeline.
+- **Skills & Expertise**: Categorized technical competencies (Frontend, Backend & Database, Mobile & Architecture, UI/UX & Workflow) aligned with real-world experience.
+- **Interactive Project Showcases**: Separate UI/UX Design and Programming sections with detail modals highlighting role, timeline, CV-aligned contributions, tech stack, and external links.
+- **Certificates Gallery**: 14 verified certificates (BNSP, Bangkit Academy, The British Institute, Dicoding) with expandable view and full-size preview modal.
+- **Contact & Location**: EmailJS-powered contact form and embedded Google Maps location.
 
-In the /personal-portfolio, you can run:
+## Project Structure
 
-### `npm start`
+```text
+src/
+├── assets/
+│   ├── font/                 # Custom Centra font files
+│   └── img/                  # Active project, profile, skill, and certificate images
+├── components/
+│   ├── layout/               # Navbar, Footer
+│   ├── sections/             # Hero, About, Skills, ProjectSection, Certificates, TechStack, Contact
+│   └── ui/                   # ProjectCard, ProjectDetailModal, CertificateModal
+├── data/                     # Centralized content modules (profile, skills, projects, certificates)
+├── styles/                   # Modular CSS (base, layout, sections, modals)
+├── App.js                    # Root Router, single AOS initialization, page composition
+└── index.js
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Tech Stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **Framework**: React 18 (Create React App)
+- **UI & Styling**: React Bootstrap, Bootstrap 5, modular custom CSS, AOS animations
+- **Routing & Contact**: React Router DOM, React Router Hash Link, EmailJS
+- **Deployment**: Vercel
 
-### `npm test`
+## Local Development
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+npm install
+npm start
+```
 
-### `npm run build`
+### Production Build
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+npm run build
+```

@@ -1,0 +1,270 @@
+/************ Navbar ************/
+nav.navbar {
+  padding: 16px 0;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 9999;
+  transition: background-color 0.28s ease-in-out, padding 0.28s ease-in-out, box-shadow 0.28s ease-in-out;
+}
+nav.navbar.scrolled,
+nav.navbar.menu-open {
+  padding: 12px 0;
+  background-color: rgba(18, 18, 22, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+nav.navbar a.navbar-brand {
+  width: auto;
+  padding: 0;
+  margin-right: 0;
+  text-decoration: none;
+}
+nav.navbar .brand-title {
+  font-size: 1.5rem;
+  color: #fff;
+  letter-spacing: 0.3px;
+}
+nav.navbar .navbar-nav .nav-link.navbar-link {
+  font-weight: 400;
+  color: #fff !important;
+  letter-spacing: 0.6px;
+  padding: 0 20px;
+  font-size: 17px;
+  opacity: 0.78;
+  transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+nav.navbar .navbar-nav a.nav-link.navbar-link:hover,
+nav.navbar .navbar-nav a.nav-link.navbar-link.active {
+  opacity: 1;
+}
+span.navbar-text {
+  display: flex;
+  align-items: center;
+}
+.social-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 14px;
+}
+.social-icon a {
+  width: 40px;
+  height: 40px;
+  position: relative;
+  background: rgba(217, 217, 217, 0.1);
+  display: inline-flex;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  flex-shrink: 0;
+}
+.social-icon a::before {
+  content: "";
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 50%;
+  transform: scale(0);
+  transition: 0.3s ease-in-out;
+}
+.social-icon a:hover::before {
+  transform: scale(1);
+}
+.social-icon a img {
+  width: 44%;
+  height: 44%;
+  object-fit: contain;
+  z-index: 1;
+  transition: 0.3s ease-in-out;
+}
+.social-icon a img.social-github-icon {
+  filter: brightness(0) invert(1);
+}
+.social-icon a:hover img {
+  filter: brightness(0) saturate(100%) invert(0%) sepia(7%) saturate(98%) hue-rotate(346deg) brightness(95%) contrast(86%);
+}
+.social-icon a:hover img.social-github-icon {
+  filter: brightness(0);
+}
+.navbar-connect-link {
+  text-decoration: none;
+}
+.navbar-text button {
+  font-weight: 700;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 10px;
+  padding: 13px 26px;
+  font-size: 16px;
+  margin-left: 16px;
+  position: relative;
+  background-color: transparent;
+  overflow: hidden;
+  white-space: nowrap;
+  transition: 0.3s ease-in-out;
+}
+.navbar-text button span {
+  position: relative;
+  z-index: 1;
+}
+.navbar-text button::before {
+  content: "";
+  width: 0%;
+  height: 100%;
+  position: absolute;
+  background-color: #fff;
+  left: 0;
+  top: 0;
+  z-index: 0;
+  transition: 0.3s ease-in-out;
+}
+.navbar-text button:hover {
+  color: #121212;
+}
+.navbar-text button:hover::before {
+  width: 100%;
+}
+nav.navbar .navbar-toggler {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 10px;
+  padding: 8px 10px;
+  background: rgba(255, 255, 255, 0.05);
+}
+nav.navbar .navbar-toggler:active,
+nav.navbar .navbar-toggler:focus {
+  outline: none;
+  box-shadow: none;
+}
+nav.navbar .navbar-toggler-icon {
+  width: 22px;
+  height: 16px;
+  background-image: none;
+  position: relative;
+  border-bottom: 2px solid #fff;
+  transition: all 300ms linear;
+  top: -1px;
+}
+nav.navbar .navbar-toggler-icon:after,
+nav.navbar .navbar-toggler-icon:before {
+  width: 22px;
+  position: absolute;
+  height: 2px;
+  background-color: #fff;
+  top: 0;
+  left: 0;
+  content: '';
+  z-index: 2;
+  transition: all 300ms linear;
+}
+nav.navbar .navbar-toggler-icon:after {
+  top: 7px;
+}
+nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon:after {
+  transform: rotate(45deg);
+  background-color: #fff;
+  height: 2px;
+}
+nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon:before {
+  transform: translateY(7px) rotate(-45deg);
+  background-color: #fff;
+  height: 2px;
+}
+nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
+  border-color: transparent;
+}
+
+/************ Footer ************/
+.footer {
+  padding: 0 0 50px 0;
+  background-image: url('../assets/img/footer-bg.png');
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.footer .link-hover a {
+  transition: color 0.25s ease, transform 0.25s ease;
+  display: inline-block;
+}
+.footer .link-hover a:hover {
+  color: #60a5fa !important;
+  transform: translateX(4px);
+}
+.footer .social-icon {
+  margin-left: 0;
+}
+.footer .social-icon a img {
+  width: 44%;
+  height: 44%;
+}
+.footer p {
+  font-weight: 400;
+  font-size: 14px;
+  color: #B8B8B8;
+  letter-spacing: 0.5px;
+  margin-top: 20px;
+}
+
+@media (max-width: 767.98px) {
+  nav.navbar {
+    padding: 12px 0;
+    background-color: rgba(18, 18, 22, 0.88);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+  nav.navbar .brand-title {
+    font-size: 1.35rem;
+  }
+  nav.navbar .navbar-collapse {
+    margin-top: 14px;
+    padding: 14px 4px 8px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  nav.navbar .navbar-nav {
+    gap: 4px;
+  }
+  nav.navbar .navbar-nav .nav-link.navbar-link {
+    padding: 11px 12px;
+    font-size: 16px;
+    border-radius: 10px;
+  }
+  nav.navbar .navbar-nav .nav-link.navbar-link.active {
+    background: rgba(255, 255, 255, 0.08);
+    font-weight: 600;
+  }
+  span.navbar-text {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    margin-top: 12px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  nav.navbar .social-icon {
+    margin-left: 0;
+    justify-content: flex-start;
+    gap: 10px;
+  }
+  .navbar-connect-link {
+    display: block;
+    width: 100%;
+  }
+  .navbar-text button {
+    width: 100%;
+    margin-left: 0;
+    padding: 12px 20px;
+    font-size: 15.5px;
+    border-radius: 12px;
+  }
+  .footer {
+    padding: 40px 0 32px 0 !important;
+  }
+  .footer p {
+    margin-top: 10px;
+  }
+}
